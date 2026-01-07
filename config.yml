@@ -1,0 +1,13 @@
+# --- General Settings ---
+input_folder: "inputs"              # Where your PDFs are located
+output_filename: "output_scroll.mp4"
+cache_folder: "./tmp"   # Temporary folder for processing images
+
+# --- Video Settings ---
+resolution:
+  width: 1080    # Final width (Standard Portrait)
+  height: 1920   # Height of the visible window
+
+timing:
+  seconds_per_slide: 15  # How long each slide is "visible" on average
+  fps: 30                # Frame rate of the final video
